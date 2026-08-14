@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Tintero | Café & Letras</title>
+   <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">El Tintero</div>
+        <nav>
+            <button onclick="toggleTheme()" id="btn-theme">Modo Claro</button>
+            <button onclick="toggleLanguage()" id="btn-lang">EN</button>
+        </nav>
+    </header>
+
+    <section id="hero" class="text-center">
+        <h1 data-es="Donde cada taza cuenta una historia" data-en="Where every cup tells a story" style="font-size: 2.5rem;">Donde cada taza cuenta una historia</h1>
+        <p data-es="Café de especialidad, letras y el ambiente perfecto para tu próximo capítulo." data-en="Specialty coffee, letters, and the perfect atmosphere for your next chapter.">Café de especialidad, letras y el ambiente perfecto para tu próximo capítulo.</p>
+    </section>
+
+    <section id="about">
+        <div class="grid-container">
+            <div>
+                <h2 data-es="Nuestra Historia" data-en="Our Story">Nuestra Historia</h2>
+                <p data-es="Fundado como un refugio. Concebimos este espacio como un lienzo en blanco para quienes buscan inspiración en el fondo de una taza." data-en="Founded as a refuge. We conceived this space as a blank canvas for those seeking inspiration at the bottom of a cup.">Fundado como un refugio. Concebimos este espacio como un lienzo en blanco para quienes buscan inspiración en el fondo de una taza.</p>
+            </div>
+            <div>
+                <h2 data-es="Misión y Visión" data-en="Mission & Vision">Misión y Visión</h2>
+                <p data-es="Misión: Extraer la esencia de los mejores granos para acompañar grandes ideas. Visión: Convertirnos en el punto de encuentro literario y cultural por excelencia." data-en="Mission: Extract the essence of the best beans to accompany great ideas. Vision: To become the ultimate literary and cultural meeting point.">Misión: Extraer la esencia de los mejores granos para acompañar grandes ideas. Visión: Convertirnos en el punto de encuentro literario y cultural por excelencia.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="promo">
+        <div class="promo-banner">
+            <h2 data-es="El Prólogo del Día (Promociones)" data-en="Today's Prologue (Promos)">El Prólogo del Día (Promociones)</h2>
+            <p data-es="Muestra tu libro favorito en barra y recibe un 15% de descuento en bebidas clásicas." data-en="Show your favorite book at the bar and get 15% off classic drinks." style="font-size: 1.2rem; font-style: italic;">Muestra tu libro favorito en barra y recibe un 15% de descuento en bebidas clásicas.</p>
+        </div>
+    </section>
+
+    <section id="menu">
+        <h2 class="text-center" data-es="La Colección (Menú)" data-en="The Collection (Menu)">La Colección (Menú)</h2>
+        <div class="grid-container" id="product-container">
+            <!-- Los productos se inyectan con JavaScript -->
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="text-center" data-es="Contacto y Coordenadas" data-en="Contact & Coordinates">Contacto y Coordenadas</h2>
+        <div class="grid-container">
+            <div>
+                <h3 data-es="Escríbenos unas líneas" data-en="Drop us a line">Escríbenos unas líneas</h3>
+                <p data-es="Horarios: Lunes a Sábado | 08:00 - 22:00" data-en="Hours: Mon-Sat | 08:00 - 22:00">Horarios: Lunes a Sábado | 08:00 - 22:00</p>
+                <form>
+                    <input type="text" placeholder="Nombre / Name" required>
+                    <input type="email" placeholder="Correo / Email" required>
+                    <textarea placeholder="Tu mensaje / Your message" rows="5" required></textarea>
+                    <button type="button" class="btn-submit" data-es="Enviar Mensaje" data-en="Send Message">Enviar Mensaje</button>
+                </form>
+            </div>
+            <div>
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3394.3816674956443!2d-100.61786672450137!3d28.573430475697048!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x865ff586598af941%3A0xf0e5df7612124b7d!2sUniversidad%20Tecnol%C3%B3gica%20del%20Norte%20de%20Coahuila!5e1!3m2!1ses-419!2smx!4v1786686751014!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </div>
+    </section>
+
+ <script src="index.js"></script>
+</body>
+</html>
